@@ -20,23 +20,23 @@ const ProfileOverlay = ({ scrollProgress }) => {
   ];
 
   return (
-    <motion.div 
+    <motion.div
       className="profile-overlay glass-panel"
-      style={{ 
-          opacity,
-          position: 'fixed',
-          top: '10vh',
-          left: '5vw',
-          padding: '2rem',
-          maxWidth: '400px',
-          zIndex: 10,
+      style={{
+        opacity,
+        position: 'fixed',
+        top: '10vh',
+        left: '5vw',
+        padding: '2rem',
+        maxWidth: '400px',
+        zIndex: 10,
       }}
       initial={{ opacity: 0, y: 30 }}
       animate={{ opacity: opacity, y: 0 }}
       transition={{ duration: 0.8 }}
     >
       <div style={{ padding: '0.5rem' }}>
-        <motion.h1 
+        <motion.h1
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3 }}
@@ -44,14 +44,14 @@ const ProfileOverlay = ({ scrollProgress }) => {
         >
           Dilee Thiriveedhi
         </motion.h1>
-        
+
         <motion.h3
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.5 }}
-          style={{ 
-            color: 'var(--accent)', 
-            marginBottom: '2rem', 
+          style={{
+            color: 'var(--accent)',
+            marginBottom: '2rem',
             fontSize: '1.2rem',
             textTransform: 'uppercase',
             letterSpacing: '2px'
@@ -60,7 +60,7 @@ const ProfileOverlay = ({ scrollProgress }) => {
           Full Stack Developer
         </motion.h3>
 
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.7 }}
@@ -68,7 +68,7 @@ const ProfileOverlay = ({ scrollProgress }) => {
           <h4 style={{ marginBottom: '1rem', color: 'var(--text-muted)' }}>Interests & Hobbies</h4>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.8rem' }}>
             {interests.map((interest, idx) => (
-              <span 
+              <span
                 key={idx}
                 style={{
                   display: 'flex',

@@ -20,7 +20,7 @@ export const imageManifest = [
   "/runWay/ezgif-frame-019.png",
   "/runWay/ezgif-frame-020.png",
   "/runWay/ezgif-frame-021.png",
-    "/runWayToGarage/ezgif-frame-022.png",
+  "/runWayToGarage/ezgif-frame-022.png",
   "/runWayToGarage/ezgif-frame-023.png",
   "/runWayToGarage/ezgif-frame-024.png",
   "/runWayToGarage/ezgif-frame-025.png",
